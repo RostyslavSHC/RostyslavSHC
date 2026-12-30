@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://shcherbyk.com/"><strong>shcherbyk.com</strong></a> &nbsp; · &nbsp; <a href="https://www.shcherbyk.com/portfolio/rostyslav_shcherbyk/editorial"><strong>Portfolio</strong></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/rostyslav-shcherbyk/"><strong>LinkedIn</strong></a></p>
 
-I’m Rostyslav Shcherbyk, creator of **How to Dig**, **Steelbound**, and **Pawductiwe**. I build games where a change in the weather can affect your next move, and a well-timed parry can save a fight.
+I’m Rostyslav Shcherbyk, creator of **AURELIS**, **How to Dig**, **Steelbound**, and **Pawductive**. I build games where a change in the weather can affect your next move, and a well-timed parry can save a fight.
 
 I’m studying for an **Honours Bachelor of Computer Science** specializing in **Game Engineering** at Sheridan College. I expect to graduate in April 2028.
 
@@ -39,7 +39,19 @@ I’m studying for an **Honours Bachelor of Computer Science** specializing in *
 
 ## Quest log
 
-<a href="https://shcherbyk.com/portfolio/rostyslav_shcherbyk/editorial#project-title-6"><img src="assets/0.svg" width="32%" alt="How to Dig"></a> <a href="https://shcherbyk.com/portfolio/rostyslav_shcherbyk/editorial#project-title-7"><img src="assets/1.svg" width="32%" alt="Steelbound"></a> <img src="assets/2.svg" width="32%" alt="Pawductiwe">
+<a href="https://github.com/RostyslavSHC/incident-compass"><img src="assets/aurelis.svg" width="100%" alt="AURELIS - AI-assisted incident investigation"></a>
+
+**[AURELIS](https://www.shcherbyk.com/portfolio/rostyslav_shcherbyk/editorial#project-title-1)** groups related alerts, finds similar past incidents and routes them to responders through Telegram. I built it for the Brampton AI Innovator Challenge.
+
+<a href="https://www.shcherbyk.com/portfolio/rostyslav_shcherbyk/editorial#project-title-2"><img src="assets/rind.svg" width="32%" alt="RIND - FINANCIAL SIMULATOR"></a> <a href="https://www.shcherbyk.com/portfolio/rostyslav_shcherbyk/editorial#project-title-3"><img src="assets/storeflow.svg" width="32%" alt="StoreFlow - C# / ASP.NET CORE"></a> <a href="https://www.shcherbyk.com/portfolio/rostyslav_shcherbyk/editorial#project-title-4"><img src="assets/editor.svg" width="32%" alt="3D Game Editor - MONOGAME / C#"></a>
+
+<a href="https://www.shcherbyk.com/portfolio/rostyslav_shcherbyk/editorial#project-title-6"><img src="assets/0.svg" width="32%" alt="How to Dig"></a> <a href="https://www.shcherbyk.com/portfolio/rostyslav_shcherbyk/editorial#project-title-7"><img src="assets/1.svg" width="32%" alt="Steelbound"></a> <img src="assets/2.svg" width="32%" alt="Pawductive - desktop companion">
+
+<img src="assets/tanks.svg" width="32%" alt="Tanks - TANK GAME"> <img src="assets/throw.svg" width="32%" alt="Platform Throw - PLATFORM GAME"> <img src="assets/floodline.svg" width="32%" alt="Floodline - ISLAND SURVIVAL">
+
+<a href="https://github.com/RostyslavSHC/DX12"><img src="assets/renderer.svg" width="32%" alt="DirectX 12 - HLSL / RENDERING"></a> <a href="https://www.shcherbyk.com/portfolio/rostyslav_shcherbyk/editorial#project-title-5"><img src="assets/engine.svg" width="32%" alt="C++ Game Engine - RUNTIME / GAME AI"></a> <a href="https://shcherbyk.com/portfolio/rostyslav_shcherbyk/minimal"><img src="assets/twenty.svg" width="32%" alt="Twenty One - CARD GAME"></a>
+
+<a href="https://github.com/RostyslavSHC/Semester3.UnrealEngine---Endless_Runner_Game---Assignment-1"><img src="assets/runner.svg" width="32%" alt="Endless Runner - UNREAL ENGINE"></a> <a href="https://www.shcherbyk.com/portfolio/rostyslav_shcherbyk/editorial#project-title-8"><img src="assets/jam.svg" width="32%" alt="Browser Game Jam - 5-HOUR TEAM BUILD"></a> <a href="https://github.com/RostyslavSHC/EventRegistrationAPI_RostyslavShcherbyk"><img src="assets/events.svg" width="32%" alt="Event Registration - API"></a>
 
 **How to Dig** - I built a multiplayer survival game in Unity and C#. Weather, water levels, and stamina interact across levels, with UDP networking between the client and server.
 

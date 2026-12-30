@@ -8,11 +8,11 @@ I’m studying for an **Honours Bachelor of Computer Science** specializing in *
 
 ## Skill tree
 
-<img src="assets/skills-1.svg" width="100%" alt="Gameplay &amp; AI - Unity · Unreal Engine 5 · C# - Combat, enemy AI and survival systems | Graphics &amp; rendering - C++ · DirectX 12 · HLSL - Shaders, lighting and 3D transformations">
+<img src="assets/skill-gameplay.svg" width="49%" alt="Gameplay &amp; AI - Unity · Unreal Engine 5 · C# - Combat, enemy AI and survival systems"> <img src="assets/skill-graphics.svg" width="49%" alt="Graphics &amp; rendering - C++ · DirectX 12 · HLSL - Shaders, lighting and 3D transformations">
 
-<img src="assets/skills-2.svg" width="100%" alt="Engines &amp; tools - C++ · MonoGame · Windows Forms - Scene editors, terrain and asset pipelines | Multiplayer - UDP · RakNet · WebSockets - Client-server networking and player sync">
+<img src="assets/skill-engines.svg" width="49%" alt="Engines &amp; tools - C++ · MonoGame · Windows Forms - Scene editors, terrain and asset pipelines"> <img src="assets/skill-multiplayer.svg" width="49%" alt="Multiplayer - UDP · RakNet · WebSockets - Client-server networking and player sync">
 
-<img src="assets/skills-3.svg" width="100%" alt="Web &amp; backend - JavaScript · Node.js · ASP.NET Core - REST APIs, databases and web apps | Data, AI &amp; cloud - Python · TypeScript · SQL - Simulations, AI APIs and Cloudflare Workers">
+<img src="assets/skill-backend.svg" width="49%" alt="Web &amp; backend - JavaScript · Node.js · ASP.NET Core - REST APIs, databases and web apps"> <img src="assets/skill-data.svg" width="49%" alt="Data, AI &amp; cloud - Python · TypeScript · SQL - Simulations, AI APIs and Cloudflare Workers">
 
 <details>
 <summary><strong>Explore my tools and how I use them</strong></summary>

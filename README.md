@@ -1,6 +1,6 @@
 <a href="https://shcherbyk.com/"><img src="assets/hero.svg" width="100%" alt="Rostyslav Shcherbyk · Game developer and graphics programmer"></a>
 
-<p align="center"><a href="https://shcherbyk.com/"><strong>shcherbyk.com</strong></a> &nbsp; · &nbsp; <a href="https://shcherbyk.com/portfolio/rostyslav_shcherbyk"><strong>Interactive portfolio</strong></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/rostyslav-shcherbyk/"><strong>LinkedIn</strong></a></p>
+<p align="center"><a href="https://shcherbyk.com/"><strong>shcherbyk.com</strong></a> &nbsp; · &nbsp; <a href="https://www.shcherbyk.com/portfolio/rostyslav_shcherbyk/editorial"><strong>Portfolio</strong></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/rostyslav-shcherbyk/"><strong>LinkedIn</strong></a></p>
 
 I’m Rostyslav Shcherbyk, creator of **How to Dig**, **Steelbound**, and **Pawductiwe**. I build games where a change in the weather can affect your next move, and a well-timed parry can save a fight.
 

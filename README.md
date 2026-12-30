@@ -10,15 +10,15 @@ I’m studying for an **Honours Bachelor of Computer Science** specializing in *
 
 <a href="https://shcherbyk.com/portfolio/rostyslav_shcherbyk/editorial#project-title-6"><img src="assets/0.svg" width="32%" alt="How to Dig"></a> <a href="https://shcherbyk.com/portfolio/rostyslav_shcherbyk/editorial#project-title-7"><img src="assets/1.svg" width="32%" alt="Steelbound"></a> <img src="assets/2.svg" width="32%" alt="Pawductiwe">
 
-**How to Dig** — I built a multiplayer survival game in Unity and C#. Weather, water levels, and stamina interact across levels, with UDP networking between the client and server.
+**How to Dig** - I built a multiplayer survival game in Unity and C#. Weather, water levels, and stamina interact across levels, with UDP networking between the client and server.
 
-**Steelbound** — I’m building a first-person melee game in Unreal Engine 5. Players read the direction of an attack, time a parry, or freeze time to cast a spell.
+**Steelbound** - I’m building a first-person melee game in Unreal Engine 5. Players read the direction of an attack, time a parry, or freeze time to cast a spell.
 
 ## Under the hood
 
-[**DirectX 12 renderer**](https://github.com/RostyslavSHC/DX12) — I wrote a C++ rendering pipeline and HLSL shaders for directional, point, and spot lights using Phong shading.
+[**DirectX 12 renderer**](https://github.com/RostyslavSHC/DX12) - I wrote a C++ rendering pipeline and HLSL shaders for directional, point, and spot lights using Phong shading.
 
-[**Custom C++ engine**](https://shcherbyk.com/portfolio/rostyslav_shcherbyk/editorial#project-title-5) — I built the camera, renderer, and game object system, then used them to make a zombie survival game with enemy AI and an infection mechanic.
+[**Custom C++ engine**](https://shcherbyk.com/portfolio/rostyslav_shcherbyk/editorial#project-title-5) - I built the camera, renderer, and game object system, then used them to make a zombie survival game with enemy AI and an infection mechanic.
 
 ## Contribution trail
 

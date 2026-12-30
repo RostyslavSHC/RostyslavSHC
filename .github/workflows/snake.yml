@@ -1,0 +1,23 @@
+name: Refresh contribution snake
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 4 * * *'
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: RostyslavSHC
+          outputs: |
+            assets/snake.svg?color_snake=#ff5768&color_dots=#253142,#726233,#a58d4a,#ccae5c,#ffda73
+      - name: Save updated animation
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/snake.svg
+          git diff --cached --quiet || (git commit -m "Refresh contribution snake" && git push)
